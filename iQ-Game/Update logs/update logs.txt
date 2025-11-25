@@ -1,0 +1,17 @@
+28.04.2018 11:33 Antao Ming
+
+Calibration
+1. save the user data in .xml and reload it when the user inputs the same id
+2. change the max pressure to 20 N/cm2 which is associated with the height of the flag 
+
+Balloon Test
+1. decrease the falling speed of the balloon when no pressure or less pressure was pressed in oder to reach a smooth flying curve
+2. enable the dynamical speed changing function to motivate the user and increase the task degression
+3. 
+
+Apple Test
+1. increase the growing size of the apple from (0.2,0.2,1.0) to (0.8,0.8,1.0), this helps the user to recognize the next apple faster
+2. decrease the falling speed of the apple to provide more time for the user (on the object [AFS_Model.AppleFalling_Speed_Parameter], from 0.5 to 0.3)
+3. 
+
+Belastung Test

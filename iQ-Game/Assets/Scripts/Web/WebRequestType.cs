@@ -1,0 +1,23 @@
+﻿using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+
+public enum WebRequestType 
+{
+    SERVER_CHECK,
+    UPLOAD_TEST_PROTOCOL,
+    UPLOAD_CALIBRATION,
+    UPLOAD_GAIT_ANALYSIS,
+    UPLOAD_REACTION,
+    UPLOAD_BALLOON_GAME,
+    UPLOAD_APPLE_GAME,
+    UPLOAD_COLOR_GAME,
+    UPLOAD_JUMP_GAME,
+    UPLOAD_RESULT_CERTIFICATE,
+    USER_LOGIN_IN,
+    USER_LOGIN_OUT,
+    CREATE_NEW_PROBAND,
+    UPDATE_PROBAND_DATA,
+    GET_PROBAND_DATA,
+    GET_PROBANDS_LIST
+}

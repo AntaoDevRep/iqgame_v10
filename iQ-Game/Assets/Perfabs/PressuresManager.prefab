@@ -1,0 +1,93 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &5094168608357603922
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5094168608357603923}
+  - component: {fileID: 5094168608357603921}
+  - component: {fileID: 5094168608357603920}
+  m_Layer: 0
+  m_Name: PressuresManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5094168608357603923
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5094168608357603922}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &5094168608357603921
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5094168608357603922}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 71817d1ce5f2f5146b0470cd6e4e2693, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  CurrentPressuresInput: 0
+  PressuresInputActivated: 0
+  InCalibration: 0
+  InGaitAnalysis: 0
+  AbsoluteLeftMtkPre: 0
+  AbsoluteRightMtkPre: 0
+  AbsoluteLeftCalPre: 0
+  AbsoluteRightCalPre: 0
+  NormalizedLeftMtkPre: 0
+  NormalizedRightMtkPre: 0
+  NormalizedLeftCalPre: 0
+  NormalizedRightCalPre: 0
+  MySoleDataReceiver: {fileID: 5094168608357603920}
+  ThorsisInsoleSmoothEnabled: 0
+  LeftMtkMaxPre: 0
+  LeftMtkMinPre: 0
+  LeftHeelMaxPre: 0
+  LeftHeelMinPre: 0
+  RightMtkMaxPre: 0
+  RightMtkMinPre: 0
+  RightHeelMaxPre: 0
+  RightHeelMinPre: 0
+  PressureChangeSpeed: 100
+  FrequenceInterval: 0
+  CalibrationStep: 0
+  IeeSoleDataReceiver: {fileID: 0}
+  IeeInsoleSmoothEnabled: 0
+--- !u!114 &5094168608357603920
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5094168608357603922}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e91f39fe786a7b547a8533c0d525982e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  MyDialogManager: {fileID: 0}
+  className: com.Kenp.MyPlugin.MyPluginClass
+  ignoreClass: 0
+  iTimeInGame: 0
+  Received_Insoledata_Num: 0
+  insoleDialogHandler: {fileID: 0}
+  testResumeFlag: 0
